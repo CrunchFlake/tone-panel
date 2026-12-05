@@ -34,6 +34,20 @@ const FACTORY_PRESETS = [
     tip: 'Sehr wenig Gain, viel Höhen. Rechte Hand locker durchschlagen, linke Hand dämpft.'
   },
   {
+    id: 'stairway-intro', name: 'Stairway to Heaven – Intro', cat: 'Clean', artist: 'Led Zeppelin',
+    songs: 'Stairway to Heaven (Intro & Strophen), The Rain Song',
+    guitar: { pickup: 4, gVolume: 8, tone1: 7, tone2: 8 },
+    amp: { gain: 2, boost: false, volume: 4, treble: 6, mid: 5, bass: 5 },
+    tip: 'Im Original akustisch gespielt – also schön clean und weich. Mit den Fingern zupfen, Gitarren-Volume etwas zurück.'
+  },
+  {
+    id: 'ccr', name: 'Fortunate Son', cat: 'Crunch', artist: 'Creedence Clearwater Revival',
+    songs: 'Fortunate Son, Proud Mary, Bad Moon Rising, Green River',
+    guitar: { pickup: 1, gVolume: 10, tone1: 10, tone2: 10 },
+    amp: { gain: 4.5, boost: false, volume: 5, treble: 6.5, mid: 6.5, bass: 5 },
+    tip: 'Leicht angezerrter, knackiger Swamp-Rock. Für „Have You Ever Seen the Rain“ Gain auf ca. 3 und Schalter auf Pos. 4.'
+  },
+  {
     id: 'srv', name: 'Texas Blues', cat: 'Crunch', artist: 'Stevie Ray Vaughan',
     songs: 'Pride and Joy, Texas Flood',
     guitar: { pickup: 5, gVolume: 10, tone1: 8, tone2: 8 },
@@ -67,6 +81,13 @@ const FACTORY_PRESETS = [
     guitar: { pickup: 5, gVolume: 10, tone1: 7, tone2: 8 },
     amp: { gain: 7, boost: false, volume: 5, treble: 6, mid: 7, bass: 5 },
     tip: 'Intro mit Hals-Pickup; fürs Solo auf Position 1 (Steg) und Boost an.'
+  },
+  {
+    id: 'stairway-solo', name: 'Stairway to Heaven – Solo', cat: 'Lead', artist: 'Led Zeppelin',
+    songs: 'Stairway to Heaven (Solo & Finale), Whole Lotta Love, Rock and Roll',
+    guitar: { pickup: 1, gVolume: 10, tone1: 10, tone2: 10 },
+    amp: { gain: 7, boost: false, volume: 5, treble: 6.5, mid: 7, bass: 5.5 },
+    tip: 'Rauer, mittiger Vintage-Overdrive – kein moderner High-Gain. Für die Riffs von „Whole Lotta Love“ Gain auf ca. 6.'
   },
   {
     id: 'numb', name: 'Comfortably Numb – Solo', cat: 'Lead', artist: 'Pink Floyd',

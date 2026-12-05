@@ -1,5 +1,5 @@
-// Offline-Cache für das Tone Panel. Bei Änderungen an Dateien VERSION erhöhen.
-const VERSION = 'tonepanel-v1';
+﻿// Offline-Cache für das Tone Panel. Bei Änderungen an Dateien VERSION erhöhen.
+const VERSION = 'tonepanel-v2';
 const FILES = [
   './', 'index.html', 'styles.css', 'app.js', 'presets.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'
