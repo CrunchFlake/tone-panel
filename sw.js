@@ -1,5 +1,5 @@
 ﻿// Offline-Cache für das Tone Panel. Bei Änderungen an Dateien VERSION erhöhen.
-const VERSION = 'tonepanel-v2';
+const VERSION = 'tonepanel-v3';
 const FILES = [
   './', 'index.html', 'styles.css', 'app.js', 'presets.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'
@@ -21,7 +21,8 @@ self.addEventListener('activate', e => {
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET') return;
   e.respondWith(
-    fetch(e.request)
+    // no-cache: beim Server nachfragen statt alte Dateien aus dem HTTP-Cache zu nehmen
+    fetch(e.request, { cache: 'no-cache' })
       .then(res => {
         const copy = res.clone();
         caches.open(VERSION).then(c => c.put(e.request, copy));
